@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Countdown Calculator – Days Until Your Next Birthday</title>
+<meta name="description" content="Live birthday countdown: see exactly how many days, hours, minutes and seconds until your next birthday, which weekday it falls on, and the age you'll turn.">
+<link rel="canonical" href="https://agecalculator.bio/birthday-calculator">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Birthday Countdown Calculator – Days Until Your Next Birthday">
+<meta property="og:description" content="Live birthday countdown: see exactly how many days, hours, minutes and seconds until your next birthday, which weekday it falls on, and the age you'll turn.">
+<meta property="og:url" content="https://agecalculator.bio/birthday-calculator">
+<meta property="og:site_name" content="AgeCalculator.bio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Birthday Countdown Calculator",
+ "url": "https://agecalculator.bio/birthday-calculator",
+ "description": "Live countdown to your next birthday in days, hours, minutes and seconds.",
+ "applicationCategory": "UtilityApplication",
+ "operatingSystem": "Any",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="/" class="logo" aria-label="AgeCalculator.bio home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="17" rx="3" stroke="#2563eb" stroke-width="2"/><path d="M3 9h18" stroke="#2563eb" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="15" r="2.5" fill="#0ea5e9"/></svg>
+      AgeCalculator<span style="color:var(--primary)">.bio</span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/">Age Calculator</a></li>
+      <li><a href="/date-calculator">Date Calculator</a></li>
+      <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+      <li><a href="/age-difference-calculator">Age Difference</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Birthday Countdown Calculator</h1>
+    <p>Find out exactly how many days, hours, minutes and seconds until your next birthday.</p>
+  </div>
+</section>
+
+<main>
+<div class="container calc-wrap">
+  <div class="calc-card">
+    <div class="calc-grid">
+      <div class="field">
+        <label for="dob">Your Date of Birth</label>
+        <input type="date" id="dob">
+        <p class="hint">We only use the day and month for the countdown</p>
+      </div>
+      <div class="field" style="display:flex;align-items:flex-end">
+        <button class="btn" id="calcBtn" style="width:100%">Start Countdown</button>
+      </div>
+    </div>
+    <p class="err" id="calcErr">Please enter a valid date of birth.</p>
+
+    <div class="result" id="result" aria-live="polite">
+      <div class="result-main">
+        <div class="big" id="bdayDate">—</div>
+        <div class="sub" id="bdaySub">your next birthday</div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="num" id="cDays">—</div><div class="lbl">Days</div></div>
+        <div class="stat"><div class="num" id="cHours">—</div><div class="lbl">Hours</div></div>
+        <div class="stat"><div class="num" id="cMins">—</div><div class="lbl">Minutes</div></div>
+        <div class="stat"><div class="num" id="cSecs">—</div><div class="lbl">Seconds</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container content">
+  <h2>About the Birthday Countdown</h2>
+  <p>The <strong>birthday countdown calculator</strong> shows a live, ticking countdown to your next birthday — down to the second. Enter your date of birth and the tool works out when your birthday next occurs, which day of the week it falls on, and how old you will turn.</p>
+  <p>It is perfect for planning a party, building excitement for kids, scheduling gifts and deliveries, or simply satisfying your curiosity. Combine it with our main <a href="/">age calculator</a> to see your full age breakdown in years, months, weeks and days.</p>
+
+  <h2>Born on 29 February?</h2>
+  <p>If you were born on 29 February, your birthday only exists in leap years. In common years this countdown targets 1 March, the most widely used convention for leap-day birthdays. You can read more about the fascinating rules in our article on <a href="/leap-year-birthday">leap year birthdays</a>.</p>
+
+  <h2>Fun Birthday Facts</h2>
+  <ul>
+    <li>Studies of birth records show that mid-September dates are consistently among the most common birthdays in many countries.</li>
+    <li>29 February is the rarest birthday of all — only about 0.068% of people are born on a leap day.</li>
+    <li>In a group of just 23 people, there is a greater than 50% chance that two of them share a birthday — the famous "birthday paradox."</li>
+  </ul>
+
+  <h2>Related Tools</h2>
+  <div class="tools-grid">
+    <a class="tool-card" href="/"><h3>🧮 Age Calculator</h3><p>Your exact age in years, months and days.</p></a>
+    <a class="tool-card" href="/date-calculator"><h3>📅 Date Calculator</h3><p>Days between any two dates.</p></a>
+    <a class="tool-card" href="/age-difference-calculator"><h3>👥 Age Difference Calculator</h3><p>Find the exact age gap between two people.</p></a>
+  </div>
+</div>
+</main>
+
+<script>
+(function(){
+  var timer=null;
+  function isLeap(y){return (y%4===0&&y%100!==0)||y%400===0;}
+  document.getElementById('calcBtn').addEventListener('click',function(){
+    var v=document.getElementById('dob').value;
+    var err=document.getElementById('calcErr'),res=document.getElementById('result');
+    err.style.display='none';res.classList.remove('show');
+    if(timer)clearInterval(timer);
+    if(!v){err.style.display='block';return;}
+    var dob=new Date(v+'T00:00:00');
+    if(isNaN(dob)){err.style.display='block';return;}
+    var bm=dob.getMonth(),bd=dob.getDate();
+    function nextBday(){
+      var now=new Date();
+      var yy=now.getFullYear();
+      var next;
+      if(bm===1&&bd===29){
+        next=isLeap(yy)?new Date(yy,1,29):new Date(yy,2,1);
+        if(next<=now){yy++;next=isLeap(yy)?new Date(yy,1,29):new Date(yy,2,1);}
+      }else{
+        next=new Date(yy,bm,bd);
+        if(next<=now)next=new Date(yy+1,bm,bd);
+      }
+      return next;
+    }
+    var next=nextBday();
+    var turning=next.getFullYear()-dob.getFullYear();
+    document.getElementById('bdayDate').textContent=next.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+    document.getElementById('bdaySub').textContent='your next birthday — you will turn '+turning;
+    function tick(){
+      var now=new Date();
+      var ms=next-now;
+      if(ms<=0){document.getElementById('bdaySub').textContent='🎉 Happy Birthday!';clearInterval(timer);return;}
+      var s=Math.floor(ms/1000);
+      document.getElementById('cDays').textContent=Math.floor(s/86400);
+      document.getElementById('cHours').textContent=Math.floor(s/3600)%24;
+      document.getElementById('cMins').textContent=Math.floor(s/60)%60;
+      document.getElementById('cSecs').textContent=s%60;
+    }
+    tick();timer=setInterval(tick,1000);
+    res.classList.add('show');
+  });
+})();
+</script>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>AgeCalculator.bio</h4>
+        <p class="footer-desc">Free, fast and accurate online age calculator. Work out your exact age, count days between dates, and explore how age is calculated around the world. No sign-up, no data stored.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/">Age Calculator</a></li>
+          <li><a href="/date-calculator">Date Calculator</a></li>
+          <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+          <li><a href="/age-difference-calculator">Age Difference Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 AgeCalculator.bio — All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>

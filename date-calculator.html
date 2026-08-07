@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Calculator – Days Between Two Dates</title>
+<meta name="description" content="Free date calculator: count the exact number of days, weeks, months and years between two dates, including weekdays. Handles leap years automatically.">
+<link rel="canonical" href="https://agecalculator.bio/date-calculator">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Date Calculator – Days Between Two Dates">
+<meta property="og:description" content="Free date calculator: count the exact number of days, weeks, months and years between two dates, including weekdays. Handles leap years automatically.">
+<meta property="og:url" content="https://agecalculator.bio/date-calculator">
+<meta property="og:site_name" content="AgeCalculator.bio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Date Calculator",
+ "url": "https://agecalculator.bio/date-calculator",
+ "description": "Count the days, weeks, months and years between any two dates.",
+ "applicationCategory": "UtilityApplication",
+ "operatingSystem": "Any",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="/" class="logo" aria-label="AgeCalculator.bio home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="17" rx="3" stroke="#2563eb" stroke-width="2"/><path d="M3 9h18" stroke="#2563eb" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="15" r="2.5" fill="#0ea5e9"/></svg>
+      AgeCalculator<span style="color:var(--primary)">.bio</span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/">Age Calculator</a></li>
+      <li><a href="/date-calculator">Date Calculator</a></li>
+      <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+      <li><a href="/age-difference-calculator">Age Difference</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Date Calculator – Days Between Two Dates</h1>
+    <p>Count the exact number of days, weeks, months and years between any two dates.</p>
+  </div>
+</section>
+
+<main>
+<div class="container calc-wrap">
+  <div class="calc-card">
+    <div class="calc-grid">
+      <div class="field">
+        <label for="d1">Start Date</label>
+        <input type="date" id="d1">
+      </div>
+      <div class="field">
+        <label for="d2">End Date</label>
+        <input type="date" id="d2">
+      </div>
+    </div>
+    <div class="btn-row"><button class="btn" id="calcBtn">Calculate Difference</button></div>
+    <p class="err" id="calcErr">Please enter two valid dates.</p>
+
+    <div class="result" id="result" aria-live="polite">
+      <div class="result-main">
+        <div class="big" id="mainDiff">—</div>
+        <div class="sub">between the two dates</div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="num" id="tDays">—</div><div class="lbl">Total Days</div></div>
+        <div class="stat"><div class="num" id="tWeeks">—</div><div class="lbl">Weeks + Days</div></div>
+        <div class="stat"><div class="num" id="tMonths">—</div><div class="lbl">Total Months</div></div>
+        <div class="stat"><div class="num" id="tWorkdays">—</div><div class="lbl">Weekdays (Mon–Fri)</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container content">
+  <h2>About the Date Calculator</h2>
+  <p>This <strong>date difference calculator</strong> counts the exact amount of time between a start date and an end date. It reports the gap as full years, months and days, and also as total days, weeks, and weekdays — useful for counting business days between two dates at a glance.</p>
+  <p>Common uses include counting days until a deadline, working out the length of a contract or project, checking how many days you have been at a job, calculating notice periods, and finding out how many days remain until a holiday or event.</p>
+
+  <h2>How the Difference Is Calculated</h2>
+  <p>The calculator counts calendar days between the two dates, automatically accounting for leap years and the different lengths of months. The years/months/days breakdown counts forward from the start date: first whole years, then whole months, then remaining days. The weekday count excludes Saturdays and Sundays but does not account for public holidays, which vary by country.</p>
+
+  <h2>Related Tools</h2>
+  <div class="tools-grid">
+    <a class="tool-card" href="/"><h3>🧮 Age Calculator</h3><p>Find your exact age in years, months and days.</p></a>
+    <a class="tool-card" href="/birthday-calculator"><h3>🎂 Birthday Countdown</h3><p>How long until your next birthday?</p></a>
+    <a class="tool-card" href="/age-difference-calculator"><h3>👥 Age Difference Calculator</h3><p>Compare two birth dates.</p></a>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+  <details class="faq-item"><summary>Does the calculator include both the start and end date?</summary><div class="faq-body">The calculator counts the time <em>between</em> the two dates, so the start date is day zero. From 1 January to 3 January is 2 days. If you need an inclusive count (common for rental or medication schedules), simply add 1 to the total days.</div></details>
+  <details class="faq-item"><summary>Are leap years handled correctly?</summary><div class="faq-body">Yes. The tool works with real calendar dates, so 29 February is automatically included in leap years.</div></details>
+  <details class="faq-item"><summary>Can I count business days?</summary><div class="faq-body">The "Weekdays" figure excludes Saturdays and Sundays. Public holidays are not excluded because they differ from country to country.</div></details>
+</div>
+</main>
+
+<script>
+(function(){
+  function diffYMD(from,to){
+    var y=0,m=0,t;
+    var cur=new Date(from.getTime());
+    while(true){t=new Date(cur.getTime());t.setFullYear(t.getFullYear()+1);if(t<=to){cur=t;y++;}else break;}
+    while(true){t=new Date(cur.getTime());t.setMonth(t.getMonth()+1);if(t<=to){cur=t;m++;}else break;}
+    var d=Math.round((to-cur)/86400000);
+    return {y:y,m:m,d:d};
+  }
+  function fmt(n){return n.toLocaleString('en-US');}
+  document.getElementById('calcBtn').addEventListener('click',function(){
+    var v1=document.getElementById('d1').value,v2=document.getElementById('d2').value;
+    var err=document.getElementById('calcErr'),res=document.getElementById('result');
+    err.style.display='none';res.classList.remove('show');
+    if(!v1||!v2){err.style.display='block';return;}
+    var a=new Date(v1+'T00:00:00'),b=new Date(v2+'T00:00:00');
+    if(isNaN(a)||isNaN(b)){err.style.display='block';return;}
+    if(a>b){var t=a;a=b;b=t;}
+    var g=diffYMD(a,b);
+    document.getElementById('mainDiff').textContent=g.y+' years, '+g.m+' months, '+g.d+' days';
+    var days=Math.round((b-a)/86400000);
+    document.getElementById('tDays').textContent=fmt(days);
+    document.getElementById('tWeeks').textContent=Math.floor(days/7)+' wk '+(days%7)+' d';
+    document.getElementById('tMonths').textContent=fmt(g.y*12+g.m)+' mo '+g.d+' d';
+    var wd=0,c=new Date(a);
+    while(c<b){c.setDate(c.getDate()+1);var dow=c.getDay();if(dow!==0&&dow!==6)wd++;}
+    document.getElementById('tWorkdays').textContent=fmt(wd);
+    res.classList.add('show');
+  });
+})();
+</script>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>AgeCalculator.bio</h4>
+        <p class="footer-desc">Free, fast and accurate online age calculator. Work out your exact age, count days between dates, and explore how age is calculated around the world. No sign-up, no data stored.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/">Age Calculator</a></li>
+          <li><a href="/date-calculator">Date Calculator</a></li>
+          <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+          <li><a href="/age-difference-calculator">Age Difference Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 AgeCalculator.bio — All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
