@@ -7,13 +7,21 @@
 <meta name="description" content="Free date calculator: count the exact number of days, weeks, months and years between two dates, including weekdays. Handles leap years automatically.">
 <link rel="canonical" href="https://agecalculator.bio/date-calculator">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2563eb">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Date Calculator – Days Between Two Dates">
 <meta property="og:description" content="Free date calculator: count the exact number of days, weeks, months and years between two dates, including weekdays. Handles leap years automatically.">
 <meta property="og:url" content="https://agecalculator.bio/date-calculator">
 <meta property="og:site_name" content="AgeCalculator.bio">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://agecalculator.bio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Date Calculator – Days Between Two Dates">
+<meta name="twitter:description" content="Free date calculator: count the exact number of days, weeks, months and years between two dates, including weekdays. Handles leap years automatically.">
+<meta name="twitter:image" content="https://agecalculator.bio/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 
 <script type="application/ld+json">
@@ -30,6 +38,38 @@
   "price": "0",
   "priceCurrency": "USD"
  }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does the date calculator include both the start and end date?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The calculator counts the time between the two dates, so the start date is day zero. From 1 January to 3 January is 2 days. For an inclusive count, add 1 to the total days."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are leap years handled correctly?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The tool works with real calendar dates, so 29 February is automatically included in leap years."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I count business days between two dates?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Weekdays figure excludes Saturdays and Sundays. Public holidays are not excluded because they differ from country to country."
+   }
+  }
+ ]
 }
 </script>
 </head>
@@ -95,10 +135,36 @@
 <div class="container content">
   <h2>About the Date Calculator</h2>
   <p>This <strong>date difference calculator</strong> counts the exact amount of time between a start date and an end date. It reports the gap as full years, months and days, and also as total days, weeks, and weekdays — useful for counting business days between two dates at a glance.</p>
-  <p>Common uses include counting days until a deadline, working out the length of a contract or project, checking how many days you have been at a job, calculating notice periods, and finding out how many days remain until a holiday or event.</p>
+  <p>Common uses include counting days until a deadline, working out the length of a contract or project, checking how many days you have been at a job, calculating notice periods, tracking pregnancy weeks, working out interest periods, and finding out how many days remain until a holiday, wedding or exam. Because the tool works with real calendar dates, leap years and 28/29/30/31-day months are always handled correctly.</p>
 
   <h2>How the Difference Is Calculated</h2>
   <p>The calculator counts calendar days between the two dates, automatically accounting for leap years and the different lengths of months. The years/months/days breakdown counts forward from the start date: first whole years, then whole months, then remaining days. The weekday count excludes Saturdays and Sundays but does not account for public holidays, which vary by country.</p>
+  <div class="example-box">
+    <p style="margin-bottom:8px"><strong>Example:</strong> From <strong>1 January 2026</strong> to <strong>15 September 2026</strong>:</p>
+    <p style="margin:0">8 whole months (1 Jan → 1 Sep) plus 14 days = <strong>8 months, 14 days</strong> — a total of <strong>257 days</strong>, or 36 weeks and 5 days, of which 183 are weekdays.</p>
+  </div>
+
+  <h2>Handy Time-Unit Reference</h2>
+  <table>
+    <tr><th>Period</th><th>Days</th><th>Weeks</th></tr>
+    <tr><td>1 week</td><td>7</td><td>1</td></tr>
+    <tr><td>1 fortnight</td><td>14</td><td>2</td></tr>
+    <tr><td>1 common year</td><td>365</td><td>52 weeks + 1 day</td></tr>
+    <tr><td>1 leap year</td><td>366</td><td>52 weeks + 2 days</td></tr>
+    <tr><td>1 quarter (Jan–Mar 2026)</td><td>90</td><td>12 weeks + 6 days</td></tr>
+    <tr><td>180 days (visa rule of thumb)</td><td>180</td><td>25 weeks + 5 days</td></tr>
+  </table>
+
+  <h2>Days in Each Month</h2>
+  <p>Month lengths are the main reason date arithmetic is tricky. A quick reference:</p>
+  <table>
+    <tr><th>31 days</th><th>30 days</th><th>28 / 29 days</th></tr>
+    <tr><td>January, March, May, July, August, October, December</td><td>April, June, September, November</td><td>February (29 in leap years: 2024, 2028, 2032…)</td></tr>
+  </table>
+  <p>Old rhyme: "Thirty days hath September, April, June and November…" — or use this calculator and never worry about it again. For the leap-year rules in detail, see our <a href="/leap-year-birthday">leap year guide</a>.</p>
+
+  <h2>Counting Business Days</h2>
+  <p>The "Weekdays (Mon–Fri)" figure is a quick way to estimate working days for project plans, delivery windows, notice periods and payroll. Remember that public holidays are <em>not</em> excluded — subtract any holidays that fall within your range in your country. For example, a 30-day month typically contains 20–22 weekdays before holidays are removed.</p>
 
   <h2>Related Tools</h2>
   <div class="tools-grid">

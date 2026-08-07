@@ -4,16 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>How to Calculate Age Manually from Date of Birth (Step by Step)</title>
-<meta name="description" content="Learn how to calculate exact age in years, months and days from a date of birth, with worked examples, leap year rules and common mistakes to avoid.">
+<meta name="description" content="Learn how to calculate exact age in years, months and days from a date of birth, with worked examples, Excel formulas, leap year rules and common mistakes.">
 <link rel="canonical" href="https://agecalculator.bio/how-to-calculate-age">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2563eb">
 <meta property="og:type" content="website">
 <meta property="og:title" content="How to Calculate Age Manually from Date of Birth (Step by Step)">
-<meta property="og:description" content="Learn how to calculate exact age in years, months and days from a date of birth, with worked examples, leap year rules and common mistakes to avoid.">
+<meta property="og:description" content="Learn how to calculate exact age in years, months and days from a date of birth, with worked examples, Excel formulas, leap year rules and common mistakes.">
 <meta property="og:url" content="https://agecalculator.bio/how-to-calculate-age">
 <meta property="og:site_name" content="AgeCalculator.bio">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://agecalculator.bio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Calculate Age Manually from Date of Birth (Step by Step)">
+<meta name="twitter:description" content="Learn how to calculate exact age in years, months and days from a date of birth, with worked examples, Excel formulas, leap year rules and common mistakes.">
+<meta name="twitter:image" content="https://agecalculator.bio/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 
 <script type="application/ld+json">
@@ -21,18 +29,48 @@
  "@context": "https://schema.org",
  "@type": "Article",
  "headline": "How to Calculate Age Manually \u2014 Step by Step",
- "description": "How to calculate exact age in years, months and days from a date of birth, with worked examples.",
+ "description": "How to calculate exact age in years, months and days from a date of birth, with worked examples and Excel formulas.",
  "author": {
   "@type": "Organization",
   "name": "AgeCalculator.bio"
  },
  "publisher": {
   "@type": "Organization",
-  "name": "AgeCalculator.bio"
+  "name": "AgeCalculator.bio",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://agecalculator.bio/apple-touch-icon.png"
+  }
  },
+ "image": "https://agecalculator.bio/og-image.png",
  "datePublished": "2026-08-07",
- "dateModified": "2026-08-07",
+ "dateModified": "2026-08-08",
  "mainEntityOfPage": "https://agecalculator.bio/how-to-calculate-age"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://agecalculator.bio/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Blog",
+   "item": "https://agecalculator.bio/blog"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "How to Calculate Age"
+  }
+ ]
 }
 </script>
 </head>
@@ -114,8 +152,21 @@
     <li><strong>Miscounting century leap years.</strong> 2000 was a leap year; 1900 and 2100 are not.</li>
   </ul>
 
+  <h2>Calculating Age in Excel and Google Sheets</h2>
+  <p>For a whole list of birth dates, spreadsheets are the manual method's best friend. Both Excel and Google Sheets support <code>DATEDIF</code>, a function designed exactly for this. With a date of birth in cell A2:</p>
+  <div class="example-box">
+    <p style="margin-bottom:8px"><code>=DATEDIF(A2, TODAY(), "Y")</code> — completed years</p>
+    <p style="margin-bottom:8px"><code>=DATEDIF(A2, TODAY(), "YM")</code> — months since the last birthday</p>
+    <p style="margin-bottom:8px"><code>=DATEDIF(A2, TODAY(), "MD")</code> — days since the last month boundary</p>
+    <p style="margin:0"><code>=DATEDIF(A2, TODAY(), "Y") &amp; " years, " &amp; DATEDIF(A2, TODAY(), "YM") &amp; " months, " &amp; DATEDIF(A2, TODAY(), "MD") &amp; " days"</code> — the full result as text</p>
+  </div>
+  <p>Note that DATEDIF's "MD" unit has documented quirks for some end-of-month dates — the same edge cases that make manual calculation tricky. For a single date, our <a href="/">age calculator</a> is faster and avoids these pitfalls.</p>
+
+  <h2>Age for Official Forms</h2>
+  <p>Government and institutional forms usually want "age as on" a specific cut-off date — an exam eligibility date, an admission deadline, a census day. The method is identical: use the cut-off date instead of today as the target. Two tips from real-world form filling: first, always use the date format the form requests (DD/MM/YYYY vs MM/DD/YYYY confusion is the most common error); second, if a rule says "must not be over 25 years on 1 January", check whether the wording means completed years — being 25 years and 11 months usually still counts as 25.</p>
+
   <h2>Let the Calculator Do It</h2>
-  <p>Manual calculation is a great skill, but for instant, error-free results — including total months, weeks, days, hours and a next-birthday countdown — use our free <a href="/">age calculator</a>, <a href="/date-calculator">date calculator</a>, or <a href="/age-difference-calculator">age difference calculator</a>.</p>
+  <p>Manual calculation is a great skill, but for instant, error-free results — including total months, weeks, days, hours and a next-birthday countdown — use our free <a href="/">age calculator</a>, <a href="/date-calculator">date calculator</a>, or <a href="/age-difference-calculator">age difference calculator</a>. And if you're curious about milestone counts like your 10,000th day alive, see <a href="/how-many-days-old-am-i">how many days old am I?</a></p>
 </div>
 </main>
 
