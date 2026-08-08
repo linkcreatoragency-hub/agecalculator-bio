@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dog Age Calculator – Convert Dog Years to Human Years</title>
+<meta name="description" content="Free dog age calculator: convert your dog's age to human years using modern veterinary guidelines adjusted for dog size — not the outdated multiply-by-7 rule.">
+<link rel="canonical" href="https://agecalculator.bio/dog-age-calculator">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dog Age Calculator – Convert Dog Years to Human Years">
+<meta property="og:description" content="Free dog age calculator: convert your dog's age to human years using modern veterinary guidelines adjusted for dog size — not the outdated multiply-by-7 rule.">
+<meta property="og:url" content="https://agecalculator.bio/dog-age-calculator">
+<meta property="og:site_name" content="AgeCalculator.bio">
+<meta property="og:image" content="https://agecalculator.bio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dog Age Calculator – Convert Dog Years to Human Years">
+<meta name="twitter:description" content="Free dog age calculator: convert your dog's age to human years using modern veterinary guidelines adjusted for dog size — not the outdated multiply-by-7 rule.">
+<meta name="twitter:image" content="https://agecalculator.bio/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Dog Age Calculator",
+ "url": "https://agecalculator.bio/dog-age-calculator",
+ "description": "Convert dog years to human years using size-adjusted veterinary guidelines.",
+ "applicationCategory": "UtilityApplication",
+ "operatingSystem": "Any",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is one dog year really seven human years?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. A 1-year-old dog is roughly equivalent to a 15-year-old human, a 2-year-old to about 24, and after that the rate depends on the dog's size \u2014 about 4 to 7 human years per dog year."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How old is my 5-year-old dog in human years?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Roughly 36 for a small breed, 39 for a medium, 42 for a large and 45 for a giant breed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do small dogs live longer than big dogs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Within dogs, larger breeds age faster at the cellular level and face certain diseases earlier, so small breeds typically live several years longer."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="/" class="logo" aria-label="AgeCalculator.bio home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="17" rx="3" stroke="#2563eb" stroke-width="2"/><path d="M3 9h18" stroke="#2563eb" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="15" r="2.5" fill="#0ea5e9"/></svg>
+      AgeCalculator<span style="color:var(--primary)">.bio</span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/">Age Calculator</a></li>
+      <li><a href="/date-calculator">Date Calculator</a></li>
+      <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+      <li><a href="/age-difference-calculator">Age Difference</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Dog Age Calculator – Dog Years to Human Years</h1>
+    <p>Find out how old your dog is in human years, based on modern veterinary guidelines — not the old "multiply by 7" myth.</p>
+  </div>
+</section>
+
+<main>
+<div class="container calc-wrap">
+  <div class="calc-card">
+    <div class="calc-grid">
+      <div class="field">
+        <label for="dogAge">Your Dog's Age (years)</label>
+        <input type="number" id="dogAge" min="0.1" max="30" step="0.1" placeholder="e.g. 3" inputmode="decimal">
+        <p class="hint">Use decimals for puppies — 6 months = 0.5</p>
+      </div>
+      <div class="field">
+        <label for="dogSize">Dog Size</label>
+        <select id="dogSize">
+          <option value="small">Small (under 9 kg / 20 lb)</option>
+          <option value="medium" selected>Medium (9–23 kg / 20–50 lb)</option>
+          <option value="large">Large (23–40 kg / 50–90 lb)</option>
+          <option value="giant">Giant (over 40 kg / 90 lb)</option>
+        </select>
+        <p class="hint">Smaller dogs age slower after year two</p>
+      </div>
+    </div>
+    <div class="btn-row"><button class="btn" id="calcBtn">Convert to Human Years</button></div>
+    <p class="err" id="calcErr">Please enter a dog age between 0.1 and 30 years.</p>
+
+    <div class="result" id="result" aria-live="polite">
+      <div class="result-main">
+        <div class="big" id="humanYears">—</div>
+        <div class="sub" id="dogSub">in human years</div>
+      </div>
+      <div class="next-bday" id="dogNote"></div>
+    </div>
+  </div>
+</div>
+
+<div class="container content">
+  <h2>How Dog Years Are Calculated</h2>
+  <p>The old rule that one dog year equals seven human years is a myth — dogs mature much faster than that in their first two years, then age at a rate that depends heavily on size. This <strong>dog age calculator</strong> uses the guideline widely cited by veterinary organisations and breed clubs:</p>
+  <ul>
+    <li><strong>First year</strong> of a dog's life ≈ <strong>15 human years</strong></li>
+    <li><strong>Second year</strong> adds ≈ <strong>9 human years</strong> (a 2-year-old dog ≈ 24)</li>
+    <li><strong>Each year after that</strong> adds ≈ 4 (small), 5 (medium), 6 (large) or 7 (giant) human years</li>
+  </ul>
+  <p>Counter-intuitively, big dogs mature more slowly as puppies but age faster as adults — a 7-year-old Great Dane is a senior, while a 7-year-old Chihuahua is comfortably middle-aged.</p>
+
+  <h2>Dog Years to Human Years Chart</h2>
+  <table>
+    <tr><th>Dog age</th><th>Small</th><th>Medium</th><th>Large</th><th>Giant</th></tr>
+    <tr><td>1</td><td>15</td><td>15</td><td>15</td><td>15</td></tr>
+    <tr><td>2</td><td>24</td><td>24</td><td>24</td><td>24</td></tr>
+    <tr><td>3</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+    <tr><td>5</td><td>36</td><td>39</td><td>42</td><td>45</td></tr>
+    <tr><td>7</td><td>44</td><td>49</td><td>54</td><td>59</td></tr>
+    <tr><td>10</td><td>56</td><td>64</td><td>72</td><td>80</td></tr>
+    <tr><td>13</td><td>68</td><td>79</td><td>90</td><td>101</td></tr>
+    <tr><td>16</td><td>80</td><td>94</td><td>108</td><td>122</td></tr>
+  </table>
+
+  <h2>What Science Says: The Epigenetic Dog Clock</h2>
+  <p>A 2020 study of Labrador retrievers at UC San Diego compared DNA methylation in dogs and humans and proposed a research formula: <strong>human age ≈ 16 × ln(dog age) + 31</strong>. It maps a 1-year-old dog to about age 31 and an 8-week-old puppy to a 9-month-old baby, reflecting how explosively fast dogs mature early on. The logarithmic curve fits biology well for Labradors but hasn't been calibrated across all breeds and sizes, which is why everyday calculators — including this one — stick to the size-adjusted veterinary guideline.</p>
+
+  <h2>Dog Life Stages</h2>
+  <table>
+    <tr><th>Stage</th><th>Typical dog age</th><th>Human equivalent</th></tr>
+    <tr><td>Puppy</td><td>0–1 year</td><td>0–15 years</td></tr>
+    <tr><td>Young adult</td><td>1–3 years</td><td>15–30 years</td></tr>
+    <tr><td>Mature adult</td><td>3–7 years</td><td>30–50 years</td></tr>
+    <tr><td>Senior</td><td>7–11 years (size-dependent)</td><td>50–75 years</td></tr>
+    <tr><td>Geriatric</td><td>11+ years (size-dependent)</td><td>75+ years</td></tr>
+  </table>
+  <p>Veterinarians typically recommend twice-yearly checkups once a dog reaches its senior stage — which arrives sooner for larger breeds.</p>
+
+  <h2>Frequently Asked Questions</h2>
+  <details class="faq-item"><summary>Is one dog year really seven human years?</summary><div class="faq-body">No. That old shortcut underestimates early aging and overestimates later aging. A 1-year-old dog is roughly equivalent to a 15-year-old human, and after year two the rate depends on the dog's size.</div></details>
+  <details class="faq-item"><summary>How old is my 5-year-old dog in human years?</summary><div class="faq-body">Roughly 36 (small breed), 39 (medium), 42 (large) or 45 (giant). Use the calculator above for other ages.</div></details>
+  <details class="faq-item"><summary>Why do small dogs live longer than big dogs?</summary><div class="faq-body">It's one of biology's puzzles — across species, bigger animals usually live longer, but within dogs the pattern reverses. Research suggests larger breeds age faster at the cellular level and face higher risks of certain diseases earlier in life.</div></details>
+  <details class="faq-item"><summary>Does this work for cats?</summary><div class="faq-body">Cats follow a similar early curve (year one ≈ 15, year two ≈ 24, then about +4 per year) with less size variation. A cat-specific calculator is on our roadmap.</div></details>
+
+  <h2>More Free Tools</h2>
+  <div class="tools-grid">
+    <a class="tool-card" href="/"><h3>🧮 Age Calculator</h3><p>Your exact age in years, months and days.</p></a>
+    <a class="tool-card" href="/birthday-calculator"><h3>🎂 Birthday Countdown</h3><p>How long until your next birthday?</p></a>
+    <a class="tool-card" href="/age-difference-calculator"><h3>👥 Age Difference Calculator</h3><p>Compare two birth dates.</p></a>
+  </div>
+</div>
+</main>
+
+<script>
+(function(){
+  var perYear={small:4,medium:5,large:6,giant:7};
+  var labels={small:'small',medium:'medium-sized',large:'large',giant:'giant'};
+  document.getElementById('calcBtn').addEventListener('click',function(){
+    var age=parseFloat(document.getElementById('dogAge').value);
+    var size=document.getElementById('dogSize').value;
+    var err=document.getElementById('calcErr'),res=document.getElementById('result');
+    err.style.display='none';res.classList.remove('show');
+    if(isNaN(age)||age<0.1||age>30){err.style.display='block';return;}
+    var h;
+    if(age<=1){h=age*15;}
+    else if(age<=2){h=15+(age-1)*9;}
+    else {h=24+(age-2)*perYear[size];}
+    h=Math.round(h);
+    document.getElementById('humanYears').textContent='≈ '+h+' human years';
+    document.getElementById('dogSub').textContent='for a '+labels[size]+' dog aged '+age+' year'+(age===1?'':'s');
+    var stage = age<1?'a puppy 🐶':(age<3?'a young adult':(age<7?'a mature adult':(age<11?'a senior — twice-yearly vet checkups are recommended':'a geriatric dog — extra love and regular vet care recommended ❤️')));
+    document.getElementById('dogNote').innerHTML='🐕 Your dog is <strong>'+stage+'</strong>';
+    res.classList.add('show');
+  });
+})();
+</script>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>AgeCalculator.bio</h4>
+        <p class="footer-desc">Free, fast and accurate online age calculator. Work out your exact age, count days between dates, and explore how age is calculated around the world. No sign-up, no data stored.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/">Age Calculator</a></li>
+          <li><a href="/date-calculator">Date Calculator</a></li>
+          <li><a href="/birthday-calculator">Birthday Countdown</a></li>
+          <li><a href="/age-difference-calculator">Age Difference Calculator</a></li>
+          <li><a href="/dog-age-calculator">Dog Age Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 AgeCalculator.bio — All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>

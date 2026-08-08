@@ -207,6 +207,7 @@
         <div class="stat"><div class="num" id="tMins">—</div><div class="lbl">Total Minutes</div></div>
         <div class="stat"><div class="num" id="tSecs">—</div><div class="lbl">Total Seconds</div></div>
       </div>
+      <div class="next-bday" id="bornDay" style="background:#eff6ff;border-color:#bfdbfe"></div>
       <div class="next-bday" id="nextBday"></div>
     </div>
   </div>
@@ -293,6 +294,7 @@
     <a class="tool-card" href="/date-calculator"><h3>📅 Date Calculator</h3><p>Count the days, weeks and months between any two dates.</p></a>
     <a class="tool-card" href="/birthday-calculator"><h3>🎂 Birthday Countdown</h3><p>See exactly how many days, hours and minutes until your next birthday.</p></a>
     <a class="tool-card" href="/age-difference-calculator"><h3>👥 Age Difference Calculator</h3><p>Compare two birth dates and find the exact age gap.</p></a>
+    <a class="tool-card" href="/dog-age-calculator"><h3>🐕 Dog Age Calculator</h3><p>Convert dog years to human years, the vet-approved way.</p></a>
   </div>
 
   <h2>Frequently Asked Questions</h2>
@@ -359,6 +361,7 @@
     } else if(next<=target){
       next=new Date(target.getFullYear()+1,bm,bd);
     }
+    document.getElementById('bornDay').innerHTML='📅 You were born on a <strong>'+dob.toLocaleDateString('en-US',{weekday:'long'})+'</strong> ('+dob.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})+').';
     var toB=Math.round((next-target)/86400000);
     document.getElementById('nextBday').innerHTML= toB===0 ? '🎉 <strong>Happy Birthday!</strong> Today is your birthday!' : '🎂 Your next birthday is in <strong>'+fmt(toB)+' day'+(toB>1?'s':'')+'</strong> ('+next.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'})+') — you will turn <strong>'+(a.y+1)+'</strong>.';
     res.classList.add('show');
@@ -381,6 +384,7 @@
           <li><a href="/date-calculator">Date Calculator</a></li>
           <li><a href="/birthday-calculator">Birthday Countdown</a></li>
           <li><a href="/age-difference-calculator">Age Difference Calculator</a></li>
+          <li><a href="/dog-age-calculator">Dog Age Calculator</a></li>
         </ul>
       </div>
       <div>
